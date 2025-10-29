@@ -4,11 +4,11 @@ import com.vksviit.spring.bookself.exception.ResourceNotFoundException;
 import com.vksviit.spring.bookself.model.Book;
 import com.vksviit.spring.bookself.response.ApiResponse;
 import com.vksviit.spring.bookself.service.BookService;
+import jakarta.validation.Valid;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
-import javax.validation.Valid; // For validation
 
 import java.util.List;
 
